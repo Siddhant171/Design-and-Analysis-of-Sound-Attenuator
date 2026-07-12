@@ -7,7 +7,7 @@
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen)]()
 
 > **Analytical and computational prediction of Insertion Loss (IL) for industrial acoustic attenuators — Parallel Baffle Mufflers (PBM) and Radial Splitter Attenuators.**  
-> Developed as part of an Internship Research Project (IRP) at **SWA Consulting, Summer 2026**.
+> Developed as part of an Internship at **SWA Consulting, Summer 2026**.
 
 ---
 
@@ -21,10 +21,10 @@ The work is based on **Munjal's eigenvalue formulation** (*Acoustics of Ducts an
 
 | Task | Description | Script |
 | :--- | :--- | :--- |
-| **Task 1a** | Compute IL of a given PBM at octave bands (fundamental mode, below cutoff) | `Task1_IL_Calculation/final_IL_below_cutoff.py` |
-| **Task 1b** | Multi-modal root finding for higher frequencies (1000, 2000 Hz) | `Task1_IL_Calculation/multimodal_IL_higher_freq.py` |
-| **Task 2** | Inverse design — find baffle dimensions (h, d) for target IL spectrum | `Task2_Inverse_Design/hit_and_trial_h_and_d.py` |
-| **Task 3** | IL prediction for radial splitter attenuator via numerical radial integration | `Task3_Radial_Attenuator/approach1_textbook_radial_IL.py` |
+| **Task 1a** | Compute IL of a given PBM at octave bands (fundamental mode, below cutoff) | `Final IL calculation code below cutoff freq.py` |
+| **Task 1b** | Multi-modal root finding for higher frequencies (1000, 2000 Hz) | `Final IL calculation code above cutoff frequency.py` |
+| **Task 2** | Inverse design — find baffle dimensions (h, d) for target IL spectrum | `Final_Finding_baffle_width_and_air_gap.py` |
+| **Task 3** | IL prediction for radial splitter attenuator via numerical radial integration | `Final_IL_calculation_for_Radial_Attenuator.py` |
 
 ---
 
@@ -40,7 +40,7 @@ $$k_0 Z_w k_{yw} \cos(k_{y0} h) \sin(k_{yw} d) - k_w Z_0 k_{y0} \cos(k_{yw} d) \
 
 Material properties $k_w$ and $Z_w$ of the glasswool are characterised via the **Delany–Bazley empirical model**, using only the material's flow resistivity $\sigma$ as input.
 
-For a full theoretical derivation, see [`docs/IRP_Report_Sound_Attenuators.md`](docs/IRP_Report_Sound_Attenuators.md).
+For a full theoretical derivation, see the full project report.
 
 ---
 
@@ -50,18 +50,16 @@ For a full theoretical derivation, see [`docs/IRP_Report_Sound_Attenuators.md`](
 acoustic-attenuator-IL/
 │
 ├── Task1_IL_Calculation/
-│   ├── final_IL_below_cutoff.py         # Fundamental mode solver (63–2000 Hz)
-│   └── multimodal_IL_higher_freq.py     # Multi-modal solver (1000, 2000 Hz)
+│   ├── Final IL calculation code below cutoff freq.py        # Fundamental mode solver (63–2000 Hz)
+│   └── Final IL calculation code above cutoff frequency.py     # Multi-modal solver (1000, 2000 Hz)
 │
 ├── Task2_Inverse_Design/
-│   └── hit_and_trial_h_and_d.py         # Inverse design optimizer
+│   └── Final_Finding_baffle_width_and_air_gap.py        # Inverse design optimizer
 │
 ├── Task3_Radial_Attenuator/
-│   └── approach1_textbook_radial_IL.py  # Radial attenuator IL (Mechel + Simpson)
+│   └── Final_IL_calculation_for_Radial_Attenuator.py  # Radial attenuator IL 
 │
 ├── docs/
-│   └── IRP_Report_Sound_Attenuators.md  # Full project report
+│   └── Full project report
 │
-├── requirements.txt
-├── LICENSE
 └── README.md
