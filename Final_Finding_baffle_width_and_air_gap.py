@@ -6,7 +6,7 @@ L = 1.335          # Depth of the duct (flow length) in meters
 W = 1.0522         # Width of the duct in meters
 H = 1.233          # Height of the duct in meter
 
-sigma = 17400      # Flow resistivity
+sigma = 17100      # Flow resistivity
 rho0 = 1.2         # Air density
 c0 = 343.0         # Speed of sound
 Z0 = 411.6         # Characteristic impedance of air
